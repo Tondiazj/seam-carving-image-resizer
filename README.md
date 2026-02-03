@@ -1,5 +1,7 @@
 # Seam Carving – Content-Aware Image Resizer (Streamlit)
 
+**Live demo:** https://seam-carving-image-resizer.streamlit.app/
+
 A small web app that reduces image width by removing low-energy vertical seams.
 It uses Sobel energy + dynamic programming + seam backtracking.
 
@@ -55,3 +57,4 @@ Deactivate the virtual environment:
 ```bash
 deactivate
 ```
+
